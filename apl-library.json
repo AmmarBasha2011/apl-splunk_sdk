@@ -1,0 +1,20 @@
+{
+  "name": "splunk_sdk",
+  "package": "splunk-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة splunk_sdk — مكتبة splunklib للغة APL للغة APL",
+  "description": "مكتبة splunklib للغة APL. كلمات عربية للغة APL تلف حزمة splunklib.",
+  "entry": "splunk_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "splunk-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "splunk_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-splunk_sdk"
+}
